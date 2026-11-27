@@ -1,0 +1,11 @@
+# Build & CUDA binary artifacts
+*.exe
+*.obj
+*.o
+*.lib
+*.exp
+*.pdb
+*.ilk
+*.iobj
+*.ipch
+*.out
